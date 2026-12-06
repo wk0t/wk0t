@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="wk0t">
+  <defs>
+    <clipPath id="clip-wk0t-light">
+      <rect x="0.5" y="0.5" width="1279" height="319" rx="14"/>
+    </clipPath>
+    <pattern id="grid-wk0t-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0d1117" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-wk0t-light" cx="78%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.09"/>
+      <stop offset="65%" stop-color="#d97706" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentbar-wk0t-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip-wk0t-light)">
+    <rect width="1280" height="320" fill="#ffffff"/>
+    <rect width="1280" height="320" fill="url(#grid-wk0t-light)"/>
+    <rect width="1280" height="320" fill="url(#glow-wk0t-light)"/>
+    <!-- Top accent line -->
+    <rect x="0" y="0" width="1280" height="3" fill="url(#accentbar-wk0t-light)"/>
+    <!-- Left subtle vertical index rule -->
+    <line x1="28" y1="32" x2="28" y2="288" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="26" y="42" width="4" height="24" rx="2" fill="#0284c7"/>
+
+    <!-- Subtle right technical divider -->
+    <line x1="726" y1="28" x2="726" y2="292" stroke="#d0d7de" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Eyebrow row -->
+    <circle cx="64" cy="49" r="3.5" fill="#0284c7"/>
+    <text x="76" y="53" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#0284c7">GITHUB.COM/WK0T // FRANCE</text>
+    <text x="698" y="53" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#6e7781">PORTFOLIO · 2026</text>
+    
+
+    <!-- Title & Subtitle -->
+        <text x="58" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-0.8" fill="#1f2328">wk0t</text>
+        <text x="58" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#57606a">Computer science student (Bac Pro CIEL) building native console ports,</text>
+    <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#57606a">low-level homebrew, Cisco network tooling, AI agent CLIs and daily apps.</text>
+
+    <!-- Metadata pills -->
+    <rect x="58" y="250" width="103" height="26" rx="5" fill="#0284c7" fill-opacity="0.09" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="109.5" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4" fill="#0284c7">OPEN SOURCE</text>
+  <rect x="171" y="250" width="74" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="208.0" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#24292f">C / C11</text>
+  <rect x="255" y="250" width="67" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="288.5" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#24292f">PYTHON</text>
+  <rect x="332" y="250" width="96" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="380.0" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#24292f">POWERSHELL</text>
+  <rect x="438" y="250" width="117" height="26" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="496.5" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#24292f">SYSTEMS &amp; NET</text>
+
+    <!-- Custom vector artwork (x: 748..1244, y: 24..296) -->
+    
+    <g>
+      <!-- Connection traces to central hub -->
+      <path d="M 894 106 L 944 106 L 966 144" fill="none" stroke="#0284c7" stroke-width="1.5" stroke-opacity="0.65"/>
+      <path d="M 894 214 L 944 214 L 966 176" fill="none" stroke="#7c3aed" stroke-width="1.5" stroke-opacity="0.65"/>
+      <path d="M 1102 106 L 1060 106 L 1038 144" fill="none" stroke="#059669" stroke-width="1.5" stroke-opacity="0.65"/>
+      <path d="M 1102 214 L 1060 214 L 1038 176" fill="none" stroke="#d97706" stroke-width="1.5" stroke-opacity="0.65"/>
+
+      <!-- Central node -->
+      <rect x="962" y="130" width="80" height="60" rx="10" fill="#f6f8fa" stroke="#0284c7" stroke-width="1.5"/>
+      <rect x="968" y="136" width="68" height="48" rx="6" fill="#0284c7" fill-opacity="0.09"/>
+      <text x="1002" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="700" fill="#1f2328">wk0t</text>
+      <text x="1002" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#0284c7">CORE // FR</text>
+
+      <!-- Top-left: Recomp -->
+      <rect x="758" y="64" width="136" height="82" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+      <rect x="758" y="64" width="4" height="82" rx="2" fill="#0284c7"/>
+      <text x="774" y="88" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#0284c7">01 // RECOMP</text>
+      <text x="774" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Wii -&gt; PC Port</text>
+      <text x="774" y="128" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#57606a">C11 · OpenGL 3.3</text>
+      <circle cx="894" cy="106" r="3.5" fill="#0284c7"/>
+
+      <!-- Bottom-left: Homebrew -->
+      <rect x="758" y="174" width="136" height="82" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+      <rect x="758" y="174" width="4" height="82" rx="2" fill="#7c3aed"/>
+      <text x="774" y="198" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#7c3aed">02 // HOMEBREW</text>
+      <text x="774" y="219" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">3DS &amp; TI-83 CE</text>
+      <text x="774" y="238" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#57606a">ARM · eZ80 · MVD</text>
+      <circle cx="894" cy="214" r="3.5" fill="#7c3aed"/>
+
+      <!-- Top-right: Network / AI -->
+      <rect x="1102" y="64" width="136" height="82" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+      <rect x="1234" y="64" width="4" height="82" rx="2" fill="#059669"/>
+      <text x="1116" y="88" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#059669">03 // NET &amp; AI</text>
+      <text x="1116" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">MCP &amp; Agents</text>
+      <text x="1116" y="128" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#57606a">Python · JSON CLI</text>
+      <circle cx="1102" cy="106" r="3.5" fill="#059669"/>
+
+      <!-- Bottom-right: Daily Apps -->
+      <rect x="1102" y="174" width="136" height="82" rx="8" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1"/>
+      <rect x="1234" y="174" width="4" height="82" rx="2" fill="#d97706"/>
+      <text x="1116" y="198" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#d97706">04 // APPS</text>
+      <text x="1116" y="219" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2328">Daily Magazines</text>
+      <text x="1116" y="238" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#57606a">Win · Android · iOS</text>
+      <circle cx="1102" cy="214" r="3.5" fill="#d97706"/>
+
+      <!-- Subtle bottom status line -->
+      <text x="1002" y="284" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.2" fill="#6e7781">LOW-LEVEL · NETWORKING · SELF-CONTAINED TOOLS</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="112" viewBox="0 0 1280 112" role="img" aria-label="wk0t engineering snapshot">
+  <rect x="0.5" y="0.5" width="1279" height="111" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  
+  <rect x="24" y="16" width="296" height="80" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="24" y="16" width="4" height="80" rx="2" fill="#0284c7"/>
+  <text x="44" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.1" fill="#0284c7">PUBLIC REPOS</text>
+  <text x="44" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">7</text>
+  <text x="44" y="83" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#57606a">Active open-source projects</text>
+  <rect x="336" y="16" width="296" height="80" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="336" y="16" width="4" height="80" rx="2" fill="#7c3aed"/>
+  <text x="356" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.1" fill="#7c3aed">PRIMARY STACK</text>
+  <text x="356" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">C · Py · PS</text>
+  <text x="356" y="83" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#57606a">Low-level, CLI, automation</text>
+  <rect x="648" y="16" width="296" height="80" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="648" y="16" width="4" height="80" rx="2" fill="#059669"/>
+  <text x="668" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.1" fill="#059669">TARGETS</text>
+  <text x="668" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">5 Platforms</text>
+  <text x="668" y="83" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#57606a">Win · Linux · Android · 3DS · TI</text>
+  <rect x="960" y="16" width="296" height="80" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="960" y="16" width="4" height="80" rx="2" fill="#d97706"/>
+  <text x="980" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.1" fill="#d97706">TRACK</text>
+  <text x="980" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2328">Bac Pro CIEL</text>
+  <text x="980" y="83" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#57606a">Cyber, networking &amp; electronics</text>
+</svg>
